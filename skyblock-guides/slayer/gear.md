@@ -1,10 +1,8 @@
 ---
-title: 装备
+title: Gear
 parent: Slayer
 nav_order: 1
 ---
-
-[返回内容索引](../index.md)
 
 ### Weapon
 1. Livid's Dagger

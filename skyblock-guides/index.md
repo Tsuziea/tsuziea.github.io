@@ -3,8 +3,11 @@ title: SkyBlock Guides
 nav_order: 3
 has_children: true
 ---
+# SkyBlock Guides
 
-欢迎任何人在 [Issue](https://github.com/Tsuziea/tsuziea.github.io/issues) 中指出任何问题或提供改进建议。
+## List of content
+- [Slayer](slayer/index.md)
+- [Dungeon](dungeon/index.md)
 
 ## References
 - [Hypixel SkyBlock Wiki](https://hypixelskyblock.minecraft.wiki/)

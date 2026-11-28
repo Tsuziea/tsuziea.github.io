@@ -1,5 +1,5 @@
 ---
-title: 常见问题
+title: FAQ
 parent: Dungeon
 nav_order: 5
 ---
@@ -45,7 +45,7 @@ Learn more at [Loot Calculator](https://calc.pigicial.com/).
 根据 Wiki 上的公式：
 - 无 Debuff 时，EHP = `1b * (1 + 2.5k / 100) * 10 = 260b`
   > A 需要命中足足 260 箭才能将龙打死
-- 仅使用 Death Bow：DEF = `2.5k * 50% = 1.25k`，EHP = `1b * (1 + 1.25k / 100) * 10 = 135b`
+- 仅使用 Last Breath：DEF = `2.5k * 50% = 1.25k`，EHP = `1b * (1 + 1.25k / 100) * 10 = 135b`
   > A 需要 135 箭就能打死。将 Last Breath 换算成伤害，相当于 25b / Hit
 - 叠加 Lethality 后：DEF = `1.25k * 0.91 ^ 4 = 857`，EHP = `1b * (1 + 857 / 100) * 10 = 85.7b`
   > A 需要 86 箭就能将龙杀死。将 Lethality 换算成伤害，相当于 12.35b / Hit

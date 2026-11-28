@@ -4,8 +4,8 @@ parent: M7
 grand_parent: Dungeon
 nav_order: 6
 ---
-
-使用 Odin Waypoints 导入
+# Waypoints
+`/waypoints` from odin
 
 ```json
 [

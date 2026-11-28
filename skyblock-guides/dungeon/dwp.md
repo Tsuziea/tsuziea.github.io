@@ -4,7 +4,7 @@ parent: Dungeon
 nav_order: 7
 ---
 # 我的 Dungeon Waypoints
-使用 /dwp import 添加
+`/dwp import` from odin
 
 ## Secret
 ```
