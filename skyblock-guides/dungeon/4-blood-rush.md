@@ -8,29 +8,29 @@ nav_order: 4
 
 Blood Rush，简称br，指地牢开始后玩家以最快速度打开血房的阶段
 
-#### Door Camp
+### Door Camp
 
 由一名玩家以最快速度冲向下一扇门以便其余玩家 leap
 
 ## Duo Blood Rush (双人)
 
-#### Mage
+### Mage
 
 - 清下一扇门附近的怪物
 - Door Camp
 
-#### Archer
+### Archer
 
 - 清剩余区域
 - Mage 开门时 leap
 
 ## Trio Blood Rush (三人)
 
-#### Healer
+### Healer
 
 - Door Camp
 
-#### Mage
+### Mage
 
 - **避免打乱怪物仇恨**
 - 使用 *gyro* 应对非常分散，或移动很快的怪
@@ -40,7 +40,7 @@ Blood Rush，简称br，指地牢开始后玩家以最快速度打开血房的�
 - 三个及以上分支的房间（Balcony, Archway），清最小分支
 - 双层房间（Slime, Mage），清下层
 
-#### Archer
+### Archer
 
 - **避免和 Mage 抢怪**
 - 使用 *爆炸箭技能* 清被阻挡的怪
@@ -54,7 +54,7 @@ Blood Rush，简称br，指地牢开始后玩家以最快速度打开血房的�
 - Mage 寻找附近秘密，在 20s 内返回血房，开始 Blood Camp
 - 其余玩家返回仙女房，从那里找无人的分支开始 Clear
 
-#### Blood Camp (Dialogue Skip)
+### Blood Camp (Dialogue Skip)
 
 > ⚠ 部分内容尚未确认，仍需补充信息
 

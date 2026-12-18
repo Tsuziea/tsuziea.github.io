@@ -16,12 +16,12 @@ nav_order: 1
 > 使用特化武器时，Habanero Tactics 提供高额加伤
 
 ## 护甲
-#### 近战
+### 近战
 1. Shadow Assassin
 2. Necron
 3. 3/4 Crimson + Tarantula Helmet 及其升级/Warden Helmet/Crown of Avarice
 
-#### 法师
+### 法师
 1. Storm
 2. Aurora
 

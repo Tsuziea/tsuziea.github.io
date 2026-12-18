@@ -15,7 +15,7 @@ nav_order: 3
 
 Puzzle 耗时可能较长，尤其是 Quiz 和 Ice Fill，因此需要特别留意
 
-#### iClear
+### iClear
 
 <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=117461651360686&bvid=BV1S6n36TExi&cid=42847176237&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
