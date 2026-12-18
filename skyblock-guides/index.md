@@ -1,18 +1,18 @@
 ---
-title: SkyBlock Guides
+title: SkyBlock 指南
 nav_order: 3
 has_children: true
 ---
-# SkyBlock Guides
+# SkyBlock 指南
 
-## List of content
-- [Account Safety](account-safety/index.md)
-- [Trivia](trivia/index.md)
-- [Slayer](slayer/index.md)
-- [Dungeon](dungeon/index.md)
-- [Technic](technic/index.md)
+## 目录
+1. [安全](security/index.md)
+2. [地牢](dungeon/index.md)
+3. [猎手](slayer/index.md)
+4. [技巧](tech/index.md)
+5. [杂项](trivia/index.md)
 
-## References
+## 外部链接
 - [Hypixel SkyBlock Wiki](https://hypixelskyblock.minecraft.wiki/)
 - [M7 Dungeon Guides Discord](https://discord.gg/m7guides)
 - [Advanced Dungeon Guides Discord](https://discord.gg/adg)

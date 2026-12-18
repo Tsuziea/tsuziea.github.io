@@ -1,9 +1,10 @@
 ---
-title: Gear
-parent: Dungeon
-nav_order: 1
+title: 装备
+parent: 地牢
+nav_order: 2
 ---
-# Gear
+
+# 装备
 
 ## 武器
 

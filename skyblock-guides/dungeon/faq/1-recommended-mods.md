@@ -1,6 +1,6 @@
 ---
-title: Recommended Mods
-parent: FAQ
+title: 推荐模组
+parent: 常见问题
 nav_order: 1
 ---
 

@@ -1,9 +1,11 @@
 ---
-title: How to compare damage
-parent: Trivia
+title: 如何对比伤害
+parent: 杂项
 nav_order: 2
 ---
+
 # 如何对比伤害
+
 对比伤害时，应忽略固定和不确定因素
 - 宠物都是 Golden Dragon 时，加算乘区就可以忽略
 - Legion 的人数不固定，可以忽略
@@ -11,6 +13,7 @@ nav_order: 2
 对于部分不确定因素，如 Dot (Damage over time) 或 Overload，可以计算期望伤害
 
 ## 例子
+
 对比 Skeleton 和 Necron 的伤害
 
 | 属性 / 计算     | Skeleton Master | Necron    |

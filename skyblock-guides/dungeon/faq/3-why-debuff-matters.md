@@ -1,9 +1,11 @@
 ---
-title: Why Debuff Matters
-parent: FAQ
+title: 为什么 Debuff 很重要
+parent: 常见问题
 nav_order: 3
 ---
+
 # 为什么 Debuff 很重要
+
 以 P5 的龙为例，龙有 1b HP、2500 DEF，Boss 减伤机制视为 10x，假设玩家 A 在 Clear 时使用 Duplex，最高打出 1b 伤害
 
 根据 Wiki 上的公式：

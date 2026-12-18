@@ -1,6 +1,6 @@
 ---
 title: 账号被盗处理方法
-parent: Account Safety
+parent: 安全
 nav_order: 3
 ---
 

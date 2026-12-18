@@ -1,9 +1,9 @@
 ---
-title: 了解 Token
-parent: Account Safety
+title: 了解令牌
+parent: 安全
 nav_order: 5
 ---
-# 了解 Token
+# 了解令牌
 
 Token 是用于身份验证的凭证
 

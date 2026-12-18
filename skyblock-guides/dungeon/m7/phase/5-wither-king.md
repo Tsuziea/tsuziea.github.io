@@ -1,9 +1,10 @@
 ---
 title: Wither King
-parent: M7
-grand_parent: Dungeon
+parent: 阶段
+grand_parent: M7
 nav_order: 5
 ---
+
 # Wither King
 
 ## Dragon Skip Time

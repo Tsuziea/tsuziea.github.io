@@ -1,9 +1,9 @@
 ---
-title: Gear
-parent: Slayer
+title: 装备
+parent: 猎手
 nav_order: 1
 ---
-# Gear
+# 装备
 
 ## 特化武器
 - Halberd of the Shredded

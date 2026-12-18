@@ -1,5 +1,5 @@
 ---
-title: Blog
+title: 博客
 permalink: /blog/
 nav_order: 2
 ---

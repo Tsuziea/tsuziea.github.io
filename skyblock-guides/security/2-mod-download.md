@@ -1,19 +1,19 @@
 ---
-title: Minecraft 模组安全
-parent: Account Safety
+title: 下载可信的 Minecraft 模组
+parent: 安全
 nav_order: 2
 ---
 
-# Minecraft 模组安全
+# 下载可信的 Minecraft 模组
 
-Minecraft Mod 是账号被盗的常见入口之一
+Minecraft 模组 是常见的盗号方式
 
-尤其需要警惕以下情况：
+尤其警惕：
 
-- 陌生人私信发送的 Mod，要求你测试、安装的陌生 JAR 文件
-- 需要额外下载 EXE、DLL 或其他程序的 Mod（常见于注入型外挂）
+- 陌生人私信发送的模组，要求你测试、安装的陌生 JAR 文件
+- `.exe`, `.dll` 或其他可执行程序（常见于注入型外挂）
 
-## 如何选择安全的 Mod？
+## 如何安全下载模组
 
 1. 从 [Modrinth](https://modrinth.com/) 等可信平台下载
 2. 使用知名开发者维护的 GitHub 项目

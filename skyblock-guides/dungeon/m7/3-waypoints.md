@@ -1,10 +1,12 @@
 ---
 title: Waypoints
 parent: M7
-grand_parent: Dungeon
+grand_parent: 地牢
 nav_order: 6
 ---
+
 # Waypoints
+
 使用 `/skyblocker waypoints` 导入
 
 ```
