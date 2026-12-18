@@ -1,9 +1,9 @@
 ---
-title: Recommended mods
-parent: Dungeon
-nav_order: 6
+title: Recommended Mods
+parent: FAQ
+nav_order: 1
 ---
 
-## Recommended Mods
+## 推荐模组
 - [Odin](https://github.com/odtheking/Odin)
 - [NoammAddons](https://github.com/Noamm9/NoammAddons)

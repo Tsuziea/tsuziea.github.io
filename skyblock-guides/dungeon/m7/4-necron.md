@@ -1,7 +1,6 @@
 ---
-title: Maxor
+title: Necron
 parent: M7
 grand_parent: Dungeon
-nav_order: 1
+nav_order: 4
 ---
-

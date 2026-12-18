@@ -6,7 +6,7 @@ nav_order: 5
 ---
 # Wither King
 
-### Dragon Skip Time
+## Dragon Skip Time
 
 | Dragon | tick | s    |
 |:-------|:-----|:-----|

@@ -1,7 +1,6 @@
 ---
-title: Necron
+title: Goldor
 parent: M7
 grand_parent: Dungeon
-nav_order: 4
+nav_order: 3
 ---
-
