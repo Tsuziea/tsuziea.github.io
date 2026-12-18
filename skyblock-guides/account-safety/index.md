@@ -13,8 +13,8 @@ has_toc: false
 
 ## 目录
 
-1. [保护 Microsoft 账号](1-account-security)
-2. [了解恶意程序](4-learn-about-malware)
-3. [Minecraft Mod 安全](2-mods-security)
-4. [什么是 Token？](5-learn-about-tokens)
-5. [被盗号了怎么处理？](3-compromised-account)
+1. [Microsoft 账号](1-account-security)
+2. [Minecraft Mod 安全](2-mods-security)
+3. [账号被盗处理方法](3-compromised-account)
+4. [了解恶意程序](4-learn-about-malware)
+5. [了解 Token](5-learn-about-tokens)
