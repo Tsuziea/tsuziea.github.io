@@ -2,6 +2,7 @@
 title: SkyBlock 指南
 nav_order: 3
 has_children: true
+has_toc: false
 ---
 # SkyBlock 指南
 
