@@ -27,3 +27,36 @@ nav_order: 2
 `(5256.02 / 4872.99 - 1) * 100% = 7.86%`
 
 结论：Necron 的伤害期望比 Skeleton Master 高约 **7.86%**
+
+## 伤害计算器
+
+这个计算器使用简化公式
+
+<div data-damage-calculator>
+  <table>
+    <thead>
+      <tr>
+        <th>属性</th>
+        <th>数值</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th><label for="damage-strength">Strength</label></th>
+        <td><input id="damage-strength" type="number" data-stat="strength" value="0" min="0"></td>
+      </tr>
+      <tr>
+        <th><label for="damage-crit-damage">Crit Damage</label></th>
+        <td><input id="damage-crit-damage" type="number" data-stat="crit-damage" value="0" min="0"></td>
+      </tr>
+      <tr>
+        <th><label for="damage-crit-chance">Crit Chance</label></th>
+        <td><input id="damage-crit-chance" type="number" data-stat="crit-chance" value="100" min="0"></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p><strong>Multi: </strong><output data-damage-result>0.00×</output></p>
+</div>
+
+<script src="/assets/js/damage-calculator.js" defer></script>
