@@ -97,7 +97,6 @@
     });
 
     const strengthMultiplier = 1 + strength / 100;
-    const critDamageMultiplier = 1 + critDamage / 100;
     let strengthGain;
     let critDamageGain;
     let critChanceGain;
