@@ -34,9 +34,10 @@ nav_order: 2
 
 <div data-damage-calculator>
   <p>
-    <label for="damage-chart-crit-chance">图像 CC：</label>
+    <label for="damage-chart-crit-chance">CC</label>
+    <span>100%</span>
     <input id="damage-chart-crit-chance" type="range" min="100" max="200" step="1" value="100">
-    <output data-chart-crit-chance>100%</output>
+    <span>200%</span>
   </p>
   <div data-damage-cone style="width: 100%; min-height: 520px;"></div>
 

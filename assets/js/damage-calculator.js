@@ -8,7 +8,6 @@
   const gainResults = calculator.querySelectorAll('[data-gain-result]');
   const cone = calculator.querySelector('[data-damage-cone]');
   const chartCritChance = calculator.querySelector('#damage-chart-crit-chance');
-  const chartCritChanceOutput = calculator.querySelector('[data-chart-crit-chance]');
 
   const number = (name) => {
     const input = calculator.querySelector(`[data-stat="${name}"]`);
@@ -126,7 +125,6 @@
 
   fields.forEach((field) => field.addEventListener('input', calculate));
   chartCritChance?.addEventListener('input', () => {
-    chartCritChanceOutput.textContent = `${chartCritChance.value}%`;
     drawSurface(Number.parseFloat(chartCritChance.value));
   });
   calculate();
