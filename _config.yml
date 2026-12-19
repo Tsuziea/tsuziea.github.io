@@ -1,16 +1,26 @@
 title: Tsuziea
 description: Github Page
-favicon_ico: "/assets/favicon.png"
 
 remote_theme: just-the-docs/just-the-docs
 
 plugins:
   - jekyll-remote-theme
 
-color_scheme: dark
+logo: "/assets/favicon.png"
+
 search_enabled: true
+
+search:
+  focus_shortcut_key: 'k
+
 enable_copy_code_button: true
-heading_anchors: true
+
 
 mermaid:
   version: '11.12.1'
+
+nav_enabled: true
+
+heading_anchors: true
+
+color_scheme: dark
