@@ -57,6 +57,7 @@ Blood Rush，简称br，指地牢开始后玩家以最快速度打开血房的�
 ### Blood Camp (Dialogue Skip)
 
 > ⚠ 部分内容尚未确认，仍需补充信息
+{: .warning }
 
 血房开启后，Watcher 会开始生成怪物
 
