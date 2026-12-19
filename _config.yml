@@ -18,6 +18,29 @@ enable_copy_code_button: true
 mermaid:
   version: '11.12.1'
 
+aux_links:
+  "GitHub":
+    - "https://github.com/Tsuziea"
+
+aux_links_new_tab: true
+
 nav_enabled: true
 
 heading_anchors: true
+
+callouts:
+  highlight:
+    color: yellow
+  important:
+    title: Important
+    color: blue
+  new:
+    title: New
+    color: green
+  note:
+    title: Note
+    color: purple
+  warning:
+    title: Warning
+    color: red
+
