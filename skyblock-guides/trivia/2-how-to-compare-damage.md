@@ -33,6 +33,11 @@ nav_order: 2
 这个计算器使用简化公式
 
 <div data-damage-calculator>
+  <p>
+    <label for="damage-chart-crit-chance">图像 CC：</label>
+    <input id="damage-chart-crit-chance" type="range" min="100" max="200" step="1" value="100">
+    <output data-chart-crit-chance>100%</output>
+  </p>
   <div data-damage-cone style="width: 100%; min-height: 520px;"></div>
 
   <p class="damage-inputs" style="display: flex; flex-direction: column; gap: 0.5rem; align-items: flex-start;">

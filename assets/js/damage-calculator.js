@@ -7,6 +7,8 @@
   const statResults = calculator.querySelectorAll('[data-stat-result]');
   const gainResults = calculator.querySelectorAll('[data-gain-result]');
   const cone = calculator.querySelector('[data-damage-cone]');
+  const chartCritChance = calculator.querySelector('#damage-chart-crit-chance');
+  const chartCritChanceOutput = calculator.querySelector('[data-chart-crit-chance]');
 
   const number = (name) => {
     const input = calculator.querySelector(`[data-stat="${name}"]`);
@@ -43,8 +45,8 @@
     };
 
     Plotly.react(cone, [trace], {
-      margin: { l: 0, r: 0, t: 20, b: 0 },
-      title: { text: `CC = ${format(critChance)}% · CC Multi = ${format(cm)}×`, font: { size: 16 } },
+      margin: { l: 0, r: 0, t: 60, b: 0 },
+      title: { text: 'Overload Surface', y: 0.98, font: { size: 16 } },
       scene: {
         xaxis: { title: 'x / Strength' },
         yaxis: { title: 'y / Crit Damage' },
@@ -119,9 +121,14 @@
       calculator.querySelector('[data-gain-result="crit-damage"]').textContent = format(critDamageGain);
       calculator.querySelector('[data-gain-result="crit-chance"]').textContent = format(critChanceGain);
 
-    drawSurface(number('crit-chance'));
+    if (chartCritChance) drawSurface(Number.parseFloat(chartCritChance.value));
   };
 
   fields.forEach((field) => field.addEventListener('input', calculate));
+  chartCritChance?.addEventListener('input', () => {
+    chartCritChanceOutput.textContent = `${chartCritChance.value}%`;
+    drawSurface(Number.parseFloat(chartCritChance.value));
+  });
   calculate();
+  if (chartCritChance) drawSurface(Number.parseFloat(chartCritChance.value));
 })();
