@@ -16,36 +16,39 @@
 
   const format = (value) => Number(value).toFixed(2);
 
-  const drawCone = (strength, critDamage, critChance) => {
+  const drawSurface = (critChance) => {
     if (!cone || !window.Plotly || critChance < 100) return;
 
-    const sm = 1 + strength / 100;
-    const dm = 1 + critDamage / 100;
     const cm = Math.min(1.5, 1 + 0.5 * ((critChance - 100) / 100));
+    const values = [];
+    const range = [];
 
-    // O, A, B and C are the tetrahedron vertices. Its volume is
-    // sm * dm * cm / 6, so six times the volume equals Damage.
+    for (let value = 0; value <= 10000; value += 100) {
+      range.push(value);
+    }
+
+    for (const y of range) {
+      values.push(range.map((x) =>
+        (1 + x / 100) * (1 + y / 100) * cm
+      ));
+    }
+
     const trace = {
-      type: 'mesh3d',
-      x: [0, sm, 0, 0],
-      y: [0, 0, dm, 0],
-      z: [0, 0, 0, cm],
-      i: [0, 0, 0, 1],
-      j: [1, 2, 3, 2],
-      k: [2, 3, 1, 3],
-      opacity: 0.72,
-      color: '#d97706',
-      flatshading: true,
-      hovertemplate: 'STR Multi: %{x:.2f}×<br>CD Multi: %{y:.2f}×<br>CC Multi: %{z:.2f}×<extra></extra>'
+      type: 'surface',
+      x: range,
+      y: range,
+      z: values,
+      colorscale: 'Viridis',
+      hovertemplate: 'x: %{x}<br>y: %{y}<br>z: %{z:.2f}<extra></extra>'
     };
 
     Plotly.react(cone, [trace], {
       margin: { l: 0, r: 0, t: 20, b: 0 },
-      title: { text: `Damage cone · ${format(sm * dm * cm)}×`, font: { size: 16 } },
+      title: { text: `CC = ${format(critChance)}% · CC Multi = ${format(cm)}×`, font: { size: 16 } },
       scene: {
-        xaxis: { title: 'STR Multi' },
-        yaxis: { title: 'CD Multi' },
-        zaxis: { title: 'CC Multi' },
+        xaxis: { title: 'x / Strength' },
+        yaxis: { title: 'y / Crit Damage' },
+        zaxis: { title: 'Function value' },
         aspectmode: 'data'
       },
       showlegend: false
@@ -112,11 +115,11 @@
       critChanceGain = strengthMultiplier * critDamageMultiplier * 0.001;
     }
 
-    calculator.querySelector('[data-gain-result="strength"]').textContent = `${format(strengthGain)}×`;
-    calculator.querySelector('[data-gain-result="crit-damage"]').textContent = `${format(critDamageGain)}×`;
-    calculator.querySelector('[data-gain-result="crit-chance"]').textContent = `${format(critChanceGain)}×`;
+      calculator.querySelector('[data-gain-result="strength"]').textContent = format(strengthGain);
+      calculator.querySelector('[data-gain-result="crit-damage"]').textContent = format(critDamageGain);
+      calculator.querySelector('[data-gain-result="crit-chance"]').textContent = format(critChanceGain);
 
-    drawCone(strength, critDamage, number('crit-chance'));
+    drawSurface(number('crit-chance'));
   };
 
   fields.forEach((field) => field.addEventListener('input', calculate));
