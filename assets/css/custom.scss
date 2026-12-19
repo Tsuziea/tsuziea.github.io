@@ -66,3 +66,13 @@ body, .main { background: $bg; }
 }
 .search-input:focus { border: 0; outline: none; box-shadow: none; }
 .site-footer { display: none !important; }
+
+// Remove only the default code-block frame around Mermaid diagrams
+.main-content .highlight:has(code.language-mermaid),
+.main-content pre:has(code.language-mermaid) {
+  margin: 1.5rem 0;
+  padding: 0;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
