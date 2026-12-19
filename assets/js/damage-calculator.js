@@ -24,11 +24,9 @@
     const critDamage = number('crit-damage');
     const critChance = Math.max(number('crit-chance'), 0) / 100;
     const critDamageMultiplier = critDamage / 100;
-    const damage = critChance < 1
-      ? (1 + strength / 100) * (1 + critChance * critDamageMultiplier)
-      : (1 + strength / 100)
-        * (1 + critDamageMultiplier)
-        * Math.min(1.5, 1 + 0.5 * (critChance - 1));
+    const effectiveCritChance = Math.min(critChance, 1.5);
+    const damage = (1 + strength / 100)
+      * (1 + effectiveCritChance * critDamageMultiplier);
 
     result.textContent = `${format(damage)}×`;
   };
