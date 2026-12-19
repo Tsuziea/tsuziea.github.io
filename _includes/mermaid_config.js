@@ -1,7 +1,7 @@
 {
   theme: "dark",
   themeVariables: {
-    background: "#101010",
+    background: "transparent",
     primaryColor: "#1B1B1B",
     primaryTextColor: "#D4D4D4",
     primaryBorderColor: "#8B5CF6",
@@ -20,7 +20,7 @@
     nodeSpacing: 30,
     rankSpacing: 40,
     curve: "basis",
-    htmlLabels: true
+    htmlLabels: false
   },
   securityLevel: "strict"
 }
