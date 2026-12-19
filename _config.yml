@@ -4,12 +4,15 @@ favicon_ico: "/assets/favicon.png"
 
 remote_theme: just-the-docs/just-the-docs
 
-markdown: GFM
-
 plugins:
   - jekyll-remote-theme
 
 color_scheme: dark
 search_enabled: true
+enable_copy_code_button: true
 heading_anchors: true
 
+mermaid:
+  version: '11.12.1'
+
+footer_content: ""
