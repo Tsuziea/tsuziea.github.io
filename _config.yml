@@ -14,5 +14,3 @@ heading_anchors: true
 
 mermaid:
   version: '11.12.1'
-
-footer_content: ""
