@@ -71,5 +71,6 @@ nav_order: 1
 - Fairy：
 - Blood：Watcher 会生成血房怪，击杀它们打败 Watcher
   > 血房怪均有 Boss 免伤机制
+  {: .note }
 
 ## [祝福](https://hypixelskyblock.minecraft.wiki/w/Dungeon_Blessing)

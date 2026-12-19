@@ -14,6 +14,7 @@ nav_order: 1
 - Silver-Twist Karambit
 
 > 使用特化武器时，Habanero Tactics 提供高额加伤
+{: .note }
 
 ## 护甲
 ### 近战

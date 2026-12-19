@@ -17,9 +17,9 @@ Puzzle 耗时可能较长，尤其是 Quiz 和 Ice Fill，因此需要特别留�
 
 ### iClear
 
-<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=117461651360686&bvid=BV1S6n36TExi&cid=42847176237&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
-
 iClear 是 insta clear 的缩写，用于跳过一些难清的房间
+
+<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=117461651360686&bvid=BV1S6n36TExi&cid=42847176237&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
 
 ## 秘密
 
@@ -28,6 +28,7 @@ iClear 是 insta clear 的缩写，用于跳过一些难清的房间
 提高寻找秘密的效率能大幅减少 Clear 用时，[Secret Route](https://www.hypixeldungeons.com/all-secret-routes.html) 非常值得练习
 
 > 不建议用 Infiniboom TNT 代替 Superboom TNT，它的 1s 冷却会在找秘密时带来各种问题
+{: .warning }
 
 ## 额外分数
 

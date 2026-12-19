@@ -17,6 +17,7 @@ nav_order: 1
 - Damage, Strength, Crit Damage
 
 > 需要尽可能高的面板
+{: .note }
 
 箭命中时，服务器计算箭的伤害 Multiplier
 
@@ -26,3 +27,4 @@ nav_order: 1
 - 乘算乘区，如 Monster Raider Armor 的 1.3x，Overload
 
 > 需要尽可能多的乘区
+{: .note }

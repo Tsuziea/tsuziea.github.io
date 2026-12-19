@@ -42,6 +42,7 @@ Chest Quality = `[(420 * 1.03) + 10 + 13] * 1.03 + 10 + 13 = 492`
 
 > 区别：在计算 Initial Quality 时 1.05x
 > 
+{: .note }
 Chest Quality = `[(420 * 1.05 * 1.03) + 10 + 13] * 1.03 + 10 + 13 = 512`
 
 1st slot reward 允许的最大 Quality 为 `512 - 380 = 132`
