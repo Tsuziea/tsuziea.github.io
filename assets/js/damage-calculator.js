@@ -4,6 +4,7 @@
 
   const fields = calculator.querySelectorAll('input[data-stat]');
   const result = calculator.querySelector('[data-damage-result]');
+  const statResults = calculator.querySelectorAll('[data-stat-result]');
 
   const number = (name) => {
     const input = calculator.querySelector(`[data-stat="${name}"]`);
@@ -14,6 +15,11 @@
   const format = (value) => Number(value).toFixed(2);
 
   const calculate = () => {
+    statResults.forEach((output) => {
+      const value = number(output.dataset.statResult);
+      output.textContent = `${format(value / 100)}×`;
+    });
+
     const strength = number('strength');
     const critDamage = number('crit-damage');
     const critChance = Math.max(number('crit-chance'), 0) / 100;

@@ -33,30 +33,34 @@ nav_order: 2
 这个计算器使用简化公式
 
 <div data-damage-calculator>
-  <table>
+  <table style="width: 100%;">
     <thead>
       <tr>
-        <th>属性</th>
-        <th>数值</th>
+        <th style="text-align: left;">属性</th>
+        <th style="text-align: center;">数值</th>
+        <th style="text-align: left;">Multi</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <th><label for="damage-strength">Strength</label></th>
-        <td><input id="damage-strength" type="number" data-stat="strength" value="0" min="0"></td>
+        <th style="text-align: left;"><label for="damage-strength">Strength</label></th>
+        <td style="text-align: center;"><input id="damage-strength" type="number" data-stat="strength" value="0" min="0"></td>
+        <td style="text-align: left;"><output data-stat-result="strength">0.00×</output></td>
       </tr>
       <tr>
-        <th><label for="damage-crit-damage">Crit Damage</label></th>
-        <td><input id="damage-crit-damage" type="number" data-stat="crit-damage" value="0" min="0"></td>
+        <th style="text-align: left;"><label for="damage-crit-damage">Crit Damage</label></th>
+        <td style="text-align: center;"><input id="damage-crit-damage" type="number" data-stat="crit-damage" value="0" min="0"></td>
+        <td style="text-align: left;"><output data-stat-result="crit-damage">0.00×</output></td>
       </tr>
       <tr>
-        <th><label for="damage-crit-chance">Crit Chance</label></th>
-        <td><input id="damage-crit-chance" type="number" data-stat="crit-chance" value="100" min="0"></td>
+        <th style="text-align: left;"><label for="damage-crit-chance">Crit Chance</label></th>
+        <td style="text-align: center;"><input id="damage-crit-chance" type="number" data-stat="crit-chance" value="100" min="0"></td>
+        <td style="text-align: left;"><output data-stat-result="crit-chance">1.00×</output></td>
       </tr>
     </tbody>
   </table>
 
-  <p><strong>Multi: </strong><output data-damage-result>0.00×</output></p>
+  <p><strong>Damage: </strong><output data-damage-result>0.00×</output></p>
 </div>
 
 <script src="/assets/js/damage-calculator.js" defer></script>
