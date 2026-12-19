@@ -33,34 +33,50 @@ nav_order: 2
 这个计算器使用简化公式
 
 <div data-damage-calculator>
+  <p class="damage-inputs" style="display: flex; flex-direction: column; gap: 0.5rem; align-items: flex-start;">
+    <input id="damage-strength" type="number" data-stat="strength" min="0" placeholder="Strength">
+    <input id="damage-crit-damage" type="number" data-stat="crit-damage" min="0" placeholder="Crit Damage">
+    <input id="damage-crit-chance" type="number" data-stat="crit-chance" min="0" placeholder="Crit Chance">
+  </p>
+
+  <p><strong>Damage: </strong><output data-damage-result>0.00×</output></p>
+
   <table style="width: 100%;">
     <thead>
       <tr>
         <th style="text-align: left;">属性</th>
-        <th style="text-align: center;">数值</th>
         <th style="text-align: left;">Multi</th>
       </tr>
     </thead>
     <tbody>
       <tr>
         <th style="text-align: left;"><label for="damage-strength">Strength</label></th>
-        <td style="text-align: center;"><input id="damage-strength" type="number" data-stat="strength" value="0" min="0"></td>
         <td style="text-align: left;"><output data-stat-result="strength">0.00×</output></td>
       </tr>
       <tr>
         <th style="text-align: left;"><label for="damage-crit-damage">Crit Damage</label></th>
-        <td style="text-align: center;"><input id="damage-crit-damage" type="number" data-stat="crit-damage" value="0" min="0"></td>
         <td style="text-align: left;"><output data-stat-result="crit-damage">0.00×</output></td>
       </tr>
       <tr>
         <th style="text-align: left;"><label for="damage-crit-chance">Crit Chance</label></th>
-        <td style="text-align: center;"><input id="damage-crit-chance" type="number" data-stat="crit-chance" value="100" min="0"></td>
         <td style="text-align: left;"><output data-stat-result="crit-chance">1.00×</output></td>
       </tr>
     </tbody>
   </table>
 
-  <p><strong>Damage: </strong><output data-damage-result>0.00×</output></p>
+  <table>
+    <thead>
+      <tr><th>Tuning</th><th>收益</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Strength</td><td><output data-gain-result="strength">N/A</output></td></tr>
+      <tr><td>Crit Damage</td><td><output data-gain-result="crit-damage">N/A</output></td></tr>
+      <tr><td>Crit Chance</td><td><output data-gain-result="crit-chance">N/A</output></td></tr>
+    </tbody>
+  </table>
+
+  <div data-damage-cone style="width: 100%; min-height: 520px;"></div>
 </div>
 
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js" defer></script>
 <script src="/assets/js/damage-calculator.js" defer></script>
