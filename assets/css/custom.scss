@@ -65,6 +65,18 @@ body, .main { background: $bg; }
   box-shadow: none;
 }
 .search-input:focus { border: 0; outline: none; box-shadow: none; }
+.search { position: relative; }
+.search .search-icon {
+  position: absolute;
+  top: 50%;
+  left: 1.25rem;
+  z-index: 1;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: 0;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
 .site-footer { display: none !important; }
 
 // Remove only the default code-block frame around Mermaid diagrams

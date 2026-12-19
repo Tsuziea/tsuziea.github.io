@@ -12,7 +12,7 @@
     clusterBorder: "#303030",
     titleColor: "#F5F5F5",
     edgeLabelBackground: "#1B1B1B",
-    fontFamily: "inherit",
+    fontFamily: "Arial, sans-serif",
     fontSize: "16px"
   },
   themeCSS: ".node rect, .node polygon, .node circle { rx: 8px; ry: 8px; }",
@@ -20,7 +20,8 @@
     nodeSpacing: 30,
     rankSpacing: 40,
     curve: "basis",
-    htmlLabels: false
+    htmlLabels: true,
+    useMaxWidth: false
   },
   securityLevel: "strict"
 }
