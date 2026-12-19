@@ -6,15 +6,14 @@ remote_theme: just-the-docs/just-the-docs
 plugins:
   - jekyll-remote-theme
 
-logo: "/assets/favicon.png"
+logo: "/assets/tsuziea.png"
 
 search_enabled: true
 
 search:
-  focus_shortcut_key: 'k
+  focus_shortcut_key: 'f'
 
 enable_copy_code_button: true
-
 
 mermaid:
   version: '11.12.1'
@@ -22,5 +21,3 @@ mermaid:
 nav_enabled: true
 
 heading_anchors: true
-
-color_scheme: dark
