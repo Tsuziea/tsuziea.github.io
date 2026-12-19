@@ -30,6 +30,8 @@ OAuth 2.0 是一种授权框架，它允许第三方应用在用户授权的情�
 当 Launcher 使用 Microsoft 账号登录时，大致会经历以下过程
 
 ```mermaid
+%%{init: {"theme": "dark"}}%%
+
 flowchart LR
     A[Microsoft OAuth] --> B[Microsoft Token]
     B --> C[Xbox Live Auth]
